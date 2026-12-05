@@ -8,22 +8,4 @@
         android:fillColor="#000000"
         android:pathData="M0,0 H108 V108 H0 Z" />
 
-    <!-- Z -->
-    <path
-        android:strokeColor="#FFFFFF"
-        android:strokeWidth="8"
-        android:strokeLineCap="square"
-        android:strokeLineJoin="miter"
-        android:pathData="M17,35 L49,35 L17,73 L49,73"
-        android:fillColor="#00000000" />
-
-    <!-- K -->
-    <path
-        android:strokeColor="#FFFFFF"
-        android:strokeWidth="8"
-        android:strokeLineCap="square"
-        android:strokeLineJoin="miter"
-        android:pathData="M63,30 L63,78 M63,55 L91,30 M63,55 L91,80"
-        android:fillColor="#00000000" />
-
 </vector>
