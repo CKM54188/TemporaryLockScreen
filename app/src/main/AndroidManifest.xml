@@ -1,7 +1,7 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <application
         android:allowBackup="false"
-        android:label="临时锁屏"
+        android:label="绯月科技"
         android:theme="@android:style/Theme.Material.NoActionBar"
         android:supportsRtl="true">
 
