@@ -1,7 +1,9 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
     <application
         android:allowBackup="false"
-        android:label="绯月科技"
+        android:icon="@drawable/ic_launcher"
+        android:label="临时锁屏"
         android:theme="@android:style/Theme.Material.NoActionBar"
         android:supportsRtl="true">
 
@@ -16,5 +18,7 @@
             </intent-filter>
 
         </activity>
+
     </application>
+
 </manifest>
