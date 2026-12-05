@@ -3,7 +3,7 @@
     <application
         android:allowBackup="false"
         android:icon="@drawable/ic_launcher"
-        android:label="绯月科技"
+        android:label="ZK"
         android:theme="@android:style/Theme.Material.NoActionBar"
         android:supportsRtl="true">
 
